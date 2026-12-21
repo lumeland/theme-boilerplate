@@ -188,6 +188,9 @@ importers:
       oxfmt:
         specifier: ^0.75.0
         version: 0.75.0
+      packfix:
+        specifier: ^1.0.1
+        version: 1.0.1
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -915,6 +918,10 @@ packages:
       vite-plus:
         optional: true
 
+  packfix@1.0.1:
+    resolution: {integrity: sha512-U1QDhtVKRnTQLOkISwyij/LMRXlNxrzRdLP1HTPYdabH6gV7dKq5up+ebV1YZrZsRPsyjiLy0Ec++tYDuHgOoQ==}
+    hasBin: true
+
   punycode.js@2.3.1:
     resolution: {integrity: sha512-uxFIHU0YlHYhDQtV4R9J6a52SLx28BCjT+4ieh7IGbgwVJWO+km431c4yRlREUAsAmt/uMjQUyQHNEPf0M39CA==}
     engines: {node: '>=6'}
@@ -1500,6 +1507,8 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.75.0
       '@oxfmt/binding-win32-ia32-msvc': 0.75.0
       '@oxfmt/binding-win32-x64-msvc': 0.75.0
+
+  packfix@1.0.1: {}
 
   punycode.js@2.3.1: {}
 

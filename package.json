@@ -17,7 +17,7 @@
   },
   "scripts": {
     "start": "lume build -s",
-    "build": "rm -rf package && tsc -p . && cp -r src build && pnpm pack --out=package.tgz && rm -rf build && tar -xzf package.tgz && rm package.tgz && node build.js && oxfmt package/*",
+    "build": "rm -rf package && tsc -p . && cp -r src build && pnpm pack --out=package.tgz && rm -rf build && tar -xzf package.tgz && rm package.tgz && pnpm packfix --root package && oxfmt package/*",
     "fmt": "oxfmt ."
   },
   "dependencies": {
@@ -29,6 +29,7 @@
     "@lumeland/lume": "^4.0.0",
     "@types/node": "^26.6.6",
     "oxfmt": "^0.75.0",
+    "packfix": "^1.0.1",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
