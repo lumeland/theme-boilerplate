@@ -16,8 +16,9 @@
     ".": "./mod.ts"
   },
   "scripts": {
-    "start": "lume build -s",
-    "build": "rm -rf package && tsc -p . && cp -r src build && pnpm pack --out=package.tgz && rm -rf build && tar -xzf package.tgz && rm package.tgz && pnpm packfix --root package && oxfmt package/*",
+    "serve": "lume build -s",
+    "build": "lume build",
+    "package": "rm -rf package && tsc -p . && cp -r src build && pnpm pack --out=package.tgz && rm -rf build && tar -xzf package.tgz && rm package.tgz && pnpm packfix --root package && oxfmt package/*",
     "fmt": "oxfmt ."
   },
   "dependencies": {
